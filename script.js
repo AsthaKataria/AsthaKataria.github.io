@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     */
     const RESUME_CONFIG = {
         available: true,
-        path: 'C:\\Users\\utkar\\OneDrive\\Desktop\\Astha Kataria Portfolio\\assets\\Kataria_Astha_Cybersecurity_Resume.pdf',
+        path: 'assets/Kataria_Astha_Cybersecurity_Resume.pdf',
         filename: 'Kataria_Astha_Cybersecurity_Resume.pdf'
     };
 
